@@ -149,11 +149,14 @@ class Home extends Component {
                     <BannerButton type="button">GET IT NOW</BannerButton>
                   </BannerLeftPart>
                   <BannerRightPart>
-                    <BannerCloseButton
-                      data-testid="close"
-                      onClick={this.onCloseBanner}
-                    >
-                      <AiOutlineClose size={25} />
+                    <BannerCloseButton>
+                      <button
+                        type="button"
+                        data-testid="close"
+                        onClick={this.onCloseBanner}
+                      >
+                        <AiOutlineClose size={25} />
+                      </button>
                     </BannerCloseButton>
                   </BannerRightPart>
                 </BannerContainer>
@@ -165,11 +168,11 @@ class Home extends Component {
                     onChange={this.onChangeInput}
                     color={textColor}
                   />
-                  <SearchIconContainer
-                    data-testid="searchButton"
-                    onClick={this.getSearchResults}
-                  >
-                    <AiOutlineSearch size={20} />
+
+                  <SearchIconContainer onClick={this.getSearchResults}>
+                    <button data-testid="searchButton" type="button">
+                      <AiOutlineSearch size={20} />
+                    </button>
                   </SearchIconContainer>
                 </SearchContainer>
                 {this.renderHomeVideos()}

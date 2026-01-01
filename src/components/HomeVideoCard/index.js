@@ -35,11 +35,11 @@ const HomeVideoCard = props => {
         const textColor = isDarkTheme ? '#f9f9f9' : '#231f20'
 
         return (
-          <Link to={`/videos/${id}`} className='link'>
+          <Link to={`/videos/${id}`} className="link">
             <ListItem>
-              <ThumbNailImage src={thumbnailUrl} alt='video thumbnail' />
+              <ThumbNailImage src={thumbnailUrl} alt="video thumbnail" />
               <VideoDetails>
-                <ProfileImage src={profileImageUrl} alt='channel logo' />
+                <ProfileImage src={profileImageUrl} alt="channel logo" />
                 <ContentSection>
                   <Title color={textColor}>{title}</Title>
                   <ChannelName color={textColor}>{name}</ChannelName>
